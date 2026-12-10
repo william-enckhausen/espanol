@@ -3,7 +3,7 @@
     <title>William Enckhausen - Psicología del Yoga y Contemplaciones</title>
     <link href="https://es.enckhausen.com/feed.xml" rel="self" />
     <link href="https://es.enckhausen.com" />
-    <updated>2026-12-10T09:27:02-06:00</updated>
+    <updated>2026-12-10T09:31:26-06:00</updated>
     <author>
         <name>William Enckhausen</name>
     </author>
@@ -1825,17 +1825,16 @@ Un extracto de <a href="https://filedn.eu/lJ2nfF6TS2qfy9gLlLonYGy/libros/Tantra%
         <updated>2025-02-09T01:18:00-06:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Tu nombre Tu correo electrónico Mensaje Este blog respeta tu privacidad. No hay rastreadores de big data. Puedes seguir el blog de forma anónima mediante un complemento de lector de feeds para tu navegador, como Feedbro. Solo tienes que configurar el complemento para seguir williamenck.me.
+                    Contactar: Tu nombre Tu correo electrónico Mensaje Este blog respeta tu privacidad. No hay rastreadores de big data. Puedes seguir el blog de forma anónima mediante un complemento de lector de feeds para tu navegador, como Feedbro. Solo tienes que configurar el complemento para seguir&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <form action="https://web3forms.com" method="POST">  <input type="hidden" name="access_key" value="bbe9e8da-c74c-4d20-9c58-d82fc02b0fc5">   <input type="checkbox" name="botcheck" style="display: none;">  
-<p>    <label style="display: block; margin-bottom: 4px;" for="name">Tu nombre</label>     <input type="text" placeholder="Tu nombre" required="" style="width: 100%; padding: 10px;">  </p>
- 
-<p>    <label style="display: block; margin-bottom: 4px;" for="email">Tu correo electrónico</label>     <input type="email" id="email" name="email" placeholder="Tu correo electrónico" required="" style="width: 100%; padding: 10px;">  </p>
- 
-<p>    <label style="display: block; margin-bottom: 4px;" for="message">Mensaje</label>     <textarea id="message" style="width: 100%; padding: 10px;" name="message" required="" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>  </p>
+                <form action="https://web3forms.com" method="POST">
+<p><strong><span style="font-size: inherit;">Contactar:</span></strong></p>
+<p><span style="font-size: inherit; font-weight: bold;">Tu nombre</span>   <input type="text" placeholder="Tu nombre" required="" style="width: 100%; padding: 10px;">  </p>
+<p><strong>Tu</strong> <span style="font-size: inherit; font-weight: bold;">correo electrónico</span><input type="email" id="email" name="email" placeholder="Tu correo electrónico" required="" style="width: 100%; padding: 10px;"><span style="font-size: inherit;">  </span></p>
+<p><span style="font-weight: bold; font-size: inherit;">Mensaje</span>  <textarea id="message" style="width: 100%; padding: 10px;" name="message" required="" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>  </p>
   <button type="submit">Enviar mensaje</button></form>
 <p>Este blog respeta tu privacidad. No hay rastreadores de big data. Puedes seguir el blog de forma anónima mediante un complemento de lector de feeds para tu navegador, como <strong><a href="https://nodetics.com/feedbro/">Feedbro</a></strong>. Solo tienes que configurar el complemento para seguir williamenck.me. <strong><a href="https://nodetics.com/feedbro/">Feedbro</a></strong> está diseñado principalmente para navegadores de escritorio, por lo que los lectores que busquen una aplicación móvil específica tal vez prefieran una alternativa como <strong>NetNewsWire</strong> (para dispositivos Apple) o <strong>Feeder </strong>(para Android).</p>
 <p>Mi correo electrónico es <a href="mailto:william@enckhausen.com">william@enckhausen.com</a></p>
